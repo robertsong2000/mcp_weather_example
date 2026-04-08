@@ -1,0 +1,8 @@
+[project]
+name = "mcp-weather-example"
+version = "0.1.0"
+description = "一个最简单的 MCP (Model Context Protocol) 示例，用于理解核心概念"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]>=1.0.0",
+]
